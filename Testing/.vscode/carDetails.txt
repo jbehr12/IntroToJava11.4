@@ -1,0 +1,9 @@
+Car Make, Color, Horsepower
+Toyota, Blue, 275
+Honda, Black, 190
+Chevy, Red, 210
+Honda, White, 310
+Ford, Blue, 260
+Kia, White, 215
+Dodge, Black, 225
+Chevy, Gray, 280s

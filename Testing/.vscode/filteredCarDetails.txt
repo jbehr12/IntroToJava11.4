@@ -1,0 +1,4 @@
+Car Make, Color, Horsepower
+Toyota, Blue, 275
+Honda, White, 310
+Ford, Blue, 260
